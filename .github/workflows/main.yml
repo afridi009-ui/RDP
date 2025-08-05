@@ -1,0 +1,16 @@
+name: Affu
+
+on:
+  workflow_dispatch:
+
+  jobs:
+    build:
+      name: Start Building...
+      runs-on: Windows-latest
+      timeout-minutes: 360
+
+      Steps:
+       - name: Downloading & Installing
+         run: |
+           Invoke-webRequest -Uri "
+  
